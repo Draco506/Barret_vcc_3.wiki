@@ -1,36 +1,17 @@
-
----
-
-### 📖 **Documentation**
-*   [📄 **Description**](Description)
-    *   *What is Apex-Climb? Architecture & Goals.*
-*   [⚙️ **Installation**](Installation)
-    *   *Environment setup, dependencies, & flashing.*
-*   [🕹️ **Usage Guide**](Usage)
-    *   *CLI commands, gait control, & NDT scanning.*
-*   [🤝 **Contribution**](Contribution)
-    *   *Coding standards, PR process, & simulation.*
-*   [🚀 **Production**](Production)
-    *   *Deployment cycles, HSL safety, & monitoring.*
-
----
-
-### 🛠️ **Developer Tools**
-*   [🌌 **Aetheria Void (Sim)**](Simulation)
-*   [📊 **Telemetry Dashboard**](Telemetry)
-*   [⚠️ **Safety Protocols**](Safety)
-
----
-**Build Status:** `🟢 v4.2.0-stable`  
-**Lead:** [@WikiKevin]
+html
+<hr>
+<footer style="text-align: center; font-family: sans-serif; padding: 20px; color: #666;">
+  <p style="margin: 0;">
+    <strong>Aetheria Systems Robotics</strong> | <em>Precision in Motion, Safety in Silence.</em>
+  </p>
+  <p style="font-size: 0.85em; margin: 10px 0;">
+    &copy; 2006 Aetheria Systems. All Rights Reserved.
+  </p>
+  <nav style="font-size: 0.85em;">
+    <a href="Project-Home" style="color: #0056b3; text-decoration: none;">Home</a> | 
+    <a href="Safety" style="color: #0056b3; text-decoration: none;">Safety Manual</a> | 
+    <a href="Support" style="color: #0056b3; text-decoration: none;">Internal Support</a>
+  </nav>
+</footer>
 Use code with caution.
-
-To finalize your workspace, I can:
-Generate the _Footer.md to match this sidebar style.
-Create a "Getting Started" landing page that links all these sections.
-Draft a "Module Map" showing how the different folders in your repo map to these Wiki pages.
-Provide the raw Markdown for any specific sub-page you haven't filled out yet.
-
-
-
 
