@@ -19,7 +19,7 @@
     <a href="Credits" style="color: #0366d6; text-decoration: none; margin: 0 8px;">Credits</a>
   </nav>
 
-  <!-- 2006 Copyright Notice -->
+  <!-- 2026 Copyright Notice -->
   <div style="font-size: 0.8em; border-top: 1px solid #f1f1f1; display: inline-block; padding-top: 15px;">
     &copy; 2006 Aetheria Systems Robotics. All Rights Reserved.<br>
     <span style="text-transform: uppercase; font-size: 0.75em; letter-spacing: 0.5px; color: #999;">
