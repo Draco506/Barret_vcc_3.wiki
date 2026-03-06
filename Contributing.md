@@ -1,4 +1,4 @@
-🤝 Wiki: Contribution Guidelines
+🤝 Contribution Guidelines
 
 Project: Apex-Climb / ASV-OS
 
