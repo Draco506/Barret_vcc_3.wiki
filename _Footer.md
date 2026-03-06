@@ -1,19 +1,19 @@
-🌐 Aetheria Systems Internal Wiki
 
-“Precision in Motion, Safety in Silence.”
-
-Quick Navigation:
-
-🏠 Home Hub | 🛠️ Installation | 🕹️ Usage Guide | 🤝 Contribution | 🚀 Production
-System Status:
-
-🟢 ASV-OS: v2.1.4 (Stable) | 🟡 Apex-Climb: v4.2.0-beta | 🔵 Cloud-Link: Online
-
-© 2024 Aetheria Systems Robotics. Restricted Internal Access only.
-For emergency hardware overrides, contact Mission Control or use the aetheria-cli emergency-stop command.
-
-
-
+html
+<hr>
+<footer style="text-align: center; font-family: sans-serif; padding: 20px; color: #666;">
+  <p style="margin: 0;">
+    <strong>Aetheria Systems Robotics</strong> | <em>Precision in Motion, Safety in Silence.</em>
+  </p>
+  <p style="font-size: 0.85em; margin: 10px 0;">
+    &copy; 2006 Aetheria Systems. All Rights Reserved.
+  </p>
+  <nav style="font-size: 0.85em;">
+    <a href="Project-Home" style="color: #0056b3; text-decoration: none;">Home</a> | 
+    <a href="Safety" style="color: #0056b3; text-decoration: none;">Safety Manual</a> | 
+    <a href="Support" style="color: #0056b3; text-decoration: none;">Internal Support</a>
+  </nav>
+</footer>
 
 
 
