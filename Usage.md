@@ -1,4 +1,4 @@
-🕹️ Wiki: Operations & Usage Manual
+🕹️ Operations & Usage Manual
 
 Project: Apex-Climb / ASV-OS
 
