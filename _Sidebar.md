@@ -1,22 +1,31 @@
-<nav style="width: 250px; float: left; padding: 20px; border-right: 1px solid #ddd;">
-  <h3>Aetheria Navigation</h3>
-  <ul>
-    <li><a href="index.html">Home</a></li>
-    <li><a href="description.html">Description</a></li>
-    <li><a href="install.html">Installation</a></li>
-    <li><a href="usage.html">Usage</a></li>
-    <li><a href="contribute.html">Contribution</a></li>
-    <li><a href="prod.html">Production</a></li>
-  </ul>
-</nav>
-Use code with caution.
+# 📂 **Aetheria Navigation**
 
-The 2006 Legacy Footer:
-html
-<footer style="clear: both; text-align: center; padding: 40px; color: #777; font-size: 0.8em;">
-  <hr>
-  <p>&copy; 2006 Aetheria Systems Robotics. All Rights Reserved.</p>
-  <p><em>"Precision in Motion, Safety in Silence."</em></p>
-</footer>
-Use code with caution.
+### 🏢 **The Company**
+*   [🏠 Home / Overview](url)
+*   [📜 Mission & Vision](url)
+*   [👥 Team Directory](url)
+*   [📢 Announcements](url)
 
+### 🛠️ **Engineering Hub**
+*   **Locomotion Stack**
+    *   [🧗 Apex-Climb (Gecko)](url)
+    *   [🧲 Magnetic Control](url)
+*   **Sensor Suite**
+    *   [🔍 Ultrasonic NDT](url)
+    *   [📡 Lidar & Mapping](url)
+*   **Core Systems**
+    *   [🤖 ASV-OS Core](url)
+    *   [☁️ Cloud-Link API](url)
+
+### 📖 **Documentation**
+*   [🚀 Installation Guide](url)
+*   [🕹️ Usage Manual](url)
+*   [🤝 Contribution Rules](url)
+*   [📦 Production Specs](url)
+*   [⚠️ Safety Protocols](url)
+
+### 🧪 **Resources**
+*   [🌌 Aetheria Void (Sim)](url)
+*   [📓 Hardware Schematics](url)
+*   [📉 Performance Metrics](url)
+*   [❓ FAQ / Troubleshooting](url)
