@@ -1,31 +1,31 @@
-# 📂 **Aetheria Navigation**
+# 📂 **Aetheria Project Hub**
+*Project: Apex-Climb (v1.0)*
 
-### 🏢 **The Company**
-*   [🏠 Home / Overview](url)
-*   [📜 Mission & Vision](url)
-*   [👥 Team Directory](url)
-*   [📢 Announcements](url)
+---
 
-### 🛠️ **Engineering Hub**
-*   **Locomotion Stack**
-    *   [🧗 Apex-Climb (Gecko)](url)
-    *   [🧲 Magnetic Control](url)
-*   **Sensor Suite**
-    *   [🔍 Ultrasonic NDT](url)
-    *   [📡 Lidar & Mapping](url)
-*   **Core Systems**
-    *   [🤖 ASV-OS Core](url)
-    *   [☁️ Cloud-Link API](url)
+### 📘 **General**
+*   [🏠 **Home Page**](Home)
+    *   *Welcome & Project Overview*
+
+---
 
 ### 📖 **Documentation**
-*   [🚀 Installation Guide](url)
-*   [🕹️ Usage Manual](url)
-*   [🤝 Contribution Rules](url)
-*   [📦 Production Specs](url)
-*   [⚠️ Safety Protocols](url)
+*   [📄 **Description**](Description)
+    *   *Architecture & Mission Goals*
+*   [⚙️ **Installation**](Installation)
+    *   *Environment & Hardware Setup*
+*   [🕹️ **Usage Guide**](Usage)
+    *   *CLI & Locomotion Commands*
 
-### 🧪 **Resources**
-*   [🌌 Aetheria Void (Sim)](url)
-*   [📓 Hardware Schematics](url)
-*   [📉 Performance Metrics](url)
-*   [❓ FAQ / Troubleshooting](url)
+---
+
+### 🤝 **Community**
+*   [💡 **Contributing**](Contributing)
+    *   *Coding Standards & PR Process*
+*   [🎖️ **Credits**](Credits)
+    *   *Development Team & Partners*
+
+---
+**System Status:** `🟢 Optimal`
+**Revision:** `2006.03.04`
+**Lead:** [@WikiKevin]
